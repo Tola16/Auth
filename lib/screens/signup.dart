@@ -85,6 +85,22 @@ class SignupScreen extends StatelessWidget {
               },
               child: Text("SignUp", style: TextStyle(color: Colors.blue)),
             ),
+             SizedBox(height: 9),
+            Row(
+              mainAxisSize: .min,
+              children: [
+                Text("You Have An Account"),
+                TextButton(
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => LoginScreen()),
+                    );
+                  },
+                  child: Text("Login", style: TextStyle(color: Colors.blue)),
+                ),
+              ],
+            ),
           ],
         ),
       ),
